@@ -1,0 +1,18 @@
+{
+  "evidence": [
+    {
+      "id": "e1",
+      "topic": "synthetic",
+      "status": "supported"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "topic": "synthetic",
+      "refs": [
+        "e1"
+      ]
+    }
+  ]
+}
